@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Community Lab</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>AI Community Lab</h1>
+
+    <img src="assets/ai-community-lab.svg"
+         alt="Banner de AI Community Lab"
+         width="600">
+
+    <h2>Aprende tecnología desde cero</h2>
+
+    <p>
+        Estamos aprendiendo <strong>programación</strong>,
+        desarrollo web e inteligencia artificial.
+    </p>
+
+    <p>
+        Nuestro objetivo es <em>aprender, compartir y crear</em>
+        proyectos tecnológicos.
+    </p>
+
+    <h2>Nuestros objetivos</h2>
+
+    <ul>
+        <li>Aprender programación.</li>
+        <li>Desarrollar proyectos.</li>
+        <li>Compartir conocimientos.</li>
+    </ul>
+
+    <h2>Pasos para aprender desarrollo web</h2>
+
+    <ol>
+        <li>Aprender HTML.</li>
+        <li>Estudiar CSS.</li>
+        <li>Practicar JavaScript.</li>
+    </ol>
+    <h2>Únete a nuestra comunidad</h2>
+
+    <form>
+        <p>
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre"
+                   placeholder="Escribe tu nombre" required>
+        </p>
+
+        <p>
+            <label for="correo">Correo electrónico:</label>
+            <input type="email" id="correo" name="correo"
+                   placeholder="ejemplo@correo.com" required>
+        </p>
+
+        <p>
+            <label for="edad">Edad:</label>
+            <input type="number" id="edad" name="edad"
+                   placeholder="Introduce tu edad" required>
+        </p>
+
+        <p>
+            <label for="mensaje">Mensaje:</label>
+            <textarea id="mensaje" name="mensaje"
+                      rows="4" placeholder="Escribe tu mensaje"></textarea>
+        </p>
+
+        <button type="submit">Enviar</button>
+        <button type="reset">Restablecer</button>
+    </form>
+    <h2>Recursos</h2>
+    <div class="recursos">
+
+    <p>
+        Visita nuestro
+        <a href="https://github.com/Davidtechno2026-2030/ai-comunity-lab"
+           target="_blank"
+           rel="noopener noreferrer">
+            repositorio de GitHub
+        </a>.
+    </p>
+
+    </div>
+
+    <!-- Práctica de JavaScript -->
+    <section id="javascript-practica">
+        <h2>Práctica de JavaScript</h2>
+        <p>JavaScript permite añadir interactividad a AI Community Lab.</p>
+
+        <h3>Tecnologías que estamos aprendiendo</h3>
+        <ul id="lista-tecnologias"></ul>
+
+        <button id="boton-javascript" type="button">
+            Ejecutar JavaScript
+        </button>
+
+        <p id="resultado-javascript" aria-live="polite">
+            Pulsa el botón para ejecutar el programa.
+        </p>
+    </section>
+
+
+    <!-- Proyecto final: Panel de AI Community Lab -->
+    <section id="proyecto-final">
+        <h2>Panel de proyectos</h2>
+        <p>Añade, busca y organiza proyectos de nuestra comunidad.</p>
+
+        <form id="project-form">
+            <label for="project-title">Nombre del proyecto</label>
+            <input
+                id="project-title"
+                type="text"
+                placeholder="Ej. Asistente de IA"
+                required
+                maxlength="80"
+            >
+
+            <label for="project-description">Descripción</label>
+            <textarea
+                id="project-description"
+                rows="3"
+                placeholder="Describe brevemente el proyecto"
+                required
+                maxlength="300"
+            ></textarea>
+
+            <button type="submit">Añadir proyecto</button>
+        </form>
+
+        <h3>Buscar proyectos</h3>
+        <input
+            id="project-search"
+            type="search"
+            placeholder="Escribe para buscar..."
+        >
+
+        <div class="project-actions">
+            <button id="api-button" type="button">
+                Cargar ejemplo desde API
+            </button>
+        </div>
+
+        <p id="project-status" role="status" aria-live="polite">
+            Panel preparado.
+        </p>
+
+        <ul id="project-list"></ul>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
