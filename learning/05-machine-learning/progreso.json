@@ -1,0 +1,11 @@
+{
+  "modulo": 5,
+  "nombre": "Machine Learning",
+  "estado": "completado",
+  "lecciones_completadas": 10,
+  "ejercicios_completados": 10,
+  "practicas_completadas": 10,
+  "proyecto_final": true,
+  "proyecto": "Clasificador de flores Iris con KNN",
+  "exactitud_proyecto": 0.9333
+}
